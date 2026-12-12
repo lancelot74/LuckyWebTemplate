@@ -169,5 +169,5 @@ img[alt="Нүүр зураг"] { object-fit: cover; }
 .dark { color: var(--foreground); }
 
 </style>
-<script>(function(){function u(){var d=new Date(Date.now()+8*3600*1000);var e=document.getElementById("today-gmt8");if(e)e.textContent=(d.getUTCMonth()+1)+" сарын "+d.getUTCDate();}u();setInterval(u,60000);})();</script></body>
+<script>(function(){function u(){var d=new Date(Date.now()+8*3600*1000);var e=document.getElementById("today-gmt8");if(e)e.textContent=(d.getUTCMonth()+1)+" сарын "+d.getUTCDate();}u();setInterval(u,60000);})();</script><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js",{scope:"/"}).then(function(r){console.log("[SW] registered scope="+r.scope);}).catch(function(e){console.warn("[SW] reg fail",e);});}</script></body>
 </html>
